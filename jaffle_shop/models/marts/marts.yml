@@ -1,0 +1,7 @@
+models:
+  - name: fact_payments
+    description: Payments table
+  - name: dim_customers
+    description: Customers table
+  - name: fact_orders
+    description: Orders table

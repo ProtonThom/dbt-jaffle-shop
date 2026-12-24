@@ -1,0 +1,32 @@
+name: jaffle_shop
+
+profile: jaffle_shop
+
+seed-paths: ["seeds"]
+model-paths: ["models"]
+macro-paths: ["macros"]
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  jaffle_shop:
+    +schema: 00_seeds
+
+models:
+  jaffle_shop:
+    +static_analysis: strict
+    staging:
+      jaffle:
+        +schema: 02_silver_jaffle
+        +materialized: view
+      stripe:
+        +schema: 02_silver_stripe
+        +materialized: view
+    marts:
+      finance:
+        +schema: 03_gold_finance
+        +materialized: table
+      sales:
+        +schema: 03_gold_sales
+        +materialized: table

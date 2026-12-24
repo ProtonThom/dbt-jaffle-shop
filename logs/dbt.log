@@ -1,0 +1,48 @@
+==================== 2026-11-12T15:19:54.072613Z | 01a1d058-0dd6-71e1-9543-0f23cf87ee88 ====================
+15:19:54.072781 [info ]: Installing dbt project and profile setup
+15:19:54.114848 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+15:19:54.115212 [info ]: Success Project created successfully!
+15:19:54.115453 [info ]: Info Project name: jaffle_shop
+15:19:54.115566 [info ]: Info Project directory: jaffle_shop
+15:20:05.062259 [info ]: Info Setting up your profile...
+15:20:05.062711 [info ]: Loading ~/.dbt/profiles.yml
+15:20:05.063283 [info ]: Profile 'jaffle_shop' already exists. You can choose how to proceed.
+15:20:14.679201 [info ]: Info Creating new profile...
+15:23:22.845315 [info ]: Info Backup created at C:\Users\nlccotda\.dbt\profiles.yml.bkp
+15:23:22.846199 [info ]: Success Profile written to C:\Users\nlccotda\.dbt\profiles.yml
+15:23:22.846486 [info ]: Validating profile inputs, adapters, and connection
+
+15:23:22.846820 [info ]: dbt 2.0.9
+15:23:22.847159 [info ]: Started loading project
+15:23:22.856136 [info ]: Loading ~/.dbt/profiles.yml
+15:23:22.867750 [info ]: Finished loading project [  0.02s]
+15:23:22.867922 [info ]: Started debugging
+15:23:22.868004 [info ]: Debugging profile: dev
+15:23:22.868100 [info ]: Debugging dbt version: 2.0.9
+15:23:22.868171 [info ]: Debugging platform: windows x86_64 (windows)
+15:23:22.868265 [info ]: Debugging adapter type: databricks (remote)
+15:23:22.949756 [info ]: Debugging dependencies:
+  git: OK
+15:23:22.950193 [info ]: Debugging connection:
+  "schema": "dbt_thodaa",
+  "host": "dbc-ee286a6d-1f6a.cloud.databricks.com",
+  "http_path": "/sql/1.0/warehouses/edcf74197648dd7f"
+15:23:22.950739 [debug]: Databricks driver resolved: databricks 0.21.0.dev+dbt0.21.13
+15:23:28.988079 [debug]: borrow_tlocal_connection() took 6.0374355s
+15:23:28.989879 [debug]: create_debug_span(...).entered() took 39µs
+15:23:29.318180 [debug]: stmt.execute() (submit+wait_for_completion, returns reader) took 328.2193ms
+15:23:29.318220 [debug]: reader.schema() took 4.2µs
+15:23:29.322349 [debug]: do_execute(conn) (closure: stmt.execute + schema + batch loop) took 332.4088ms
+15:23:29.323450 [debug]: concat_batches + normalize_result_column_names took 989.2µs
+15:23:29.323510 [debug]: record_current_span_status_from_attrs took 30.3µs
+15:23:29.323868 [debug]: Query executed on node unknown:
+select 1 as id
+15:23:29.323972 [debug]: drop(query_span_guard) (span exit/export) took 371.1µs
+15:23:29.324192 [debug]: adapter.execute() (full call, incl. adbc_execute_with_options) took 336.07ms
+15:23:29.324247 [info ]: Debugging connection test: OK (6.4s)
+15:23:29.325521 [info ]: Debugged All checks passed!
+15:23:29.326220 [info ]: Finished debugging [  6.46s]
+15:23:29.340153 [info ]: New version available 2.0.11 (run `dbt system update`)
+15:23:29.388169 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [3m 35s]
